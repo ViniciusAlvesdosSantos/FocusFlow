@@ -1,4 +1,7 @@
 #!/bin/bash
+# ...existing code from start.sh...
+echo "This is the start script."
+#!/bin/bash
 
 cd "$(dirname "$0")"
 
