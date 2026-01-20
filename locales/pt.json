@@ -1,0 +1,100 @@
+{
+  "welcome": "Bem-vindo ao FocusFlow!",
+  "timer": {
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "reset": "Redefinir",
+    "active":"Ativo",
+    "paused": "Pausado",
+    "stop":"Parar",
+    "maximize":"Maximizar",
+    "total":"Total",
+    "complete": "Completado",
+    "focusing": "Focando",
+    "elapsed": "Decorrido"
+  },
+  "progress": {
+    "title": "Seu Progresso",
+    "day": "dia"
+  },
+  "loading": {
+    "title": "Carregando FocusFlow...",
+    "sync": "Sincronizando seus dados da nuvem"
+  },
+  "sync": {
+    "saving": "Salvando no Firebase...",
+    "saved": "Salvo",
+    "error": "Erro ao salvar"
+  },
+  "sidebar": {
+    "consistency": "Consistência é tudo",
+    "dashboard": "Painel",
+    "history": "Histórico",
+    "ai_coach": "Coach IA",
+    "manage_tasks": "Gerenciar Tarefas",
+    "daily_goal": "Progresso Diário"
+  },
+  "dashboard": {
+    "title": "Foco de Hoje",
+    "subtitle": "Acompanhe sua meta de horas diárias. Mantenha a consistência.",
+    "add_area": "Adicionar Nova Área",
+    "boost_title": "Precisa de motivação?",
+    "boost_desc": "Receba dicas personalizadas para otimizar seu tempo restante hoje.",
+    "talk_ai": "Falar com Coach IA"
+  },
+  "calendar": {
+    "title": "Histórico de Estudos",
+    "date": "Data",
+    "task": "Tarefa",
+    "duration": "Duração",
+    "no_sessions": "Nenhuma sessão registrada ainda.",
+    "streak_title": "Sequência de Consistência",
+    "day_0": "Dom",
+    "day_1": "Seg",
+    "day_2": "Ter",
+    "day_3": "Qua",
+    "day_4": "Qui",
+    "day_5": "Sex",
+    "day_6": "Sáb",
+    "less": "Menos",
+    "more": "Mais"
+  },
+  "assistant": {
+    "title": "Assistente de Estudos IA",
+    "welcome": "Olá! Eu sou o FocusFlow IA. Posso analisar sua rotina, sugerir melhorias na agenda ou te dar um incentivo. Como posso ajudar hoje?",
+    "header": "Coach de Estudos",
+    "powered": "Usando Inteligência Artificial",
+    "analyze": "Analisar Meu Dia",
+    "input_placeholder": "Peça um conselho..."
+  },
+  "tasks": {
+    "title": "Gerenciar Tarefas",
+    "add": "Adicionar Tarefa",
+    "goal": "Meta: {{hours}}h {{minutes}}m",
+    "edit": "Editar Tarefa",
+    "delete": "Excluir Tarefa"
+  },
+  "modal": {
+    "edit_goal": "Editar Meta de Estudo",
+    "new_goal": "Nova Meta de Estudo",
+    "subject": "Matéria / Área",
+    "placeholder_subject": "ex: Ciência de Dados",
+    "daily_goal": "Meta Diária (Minutos)",
+    "example_goal": "120 minutos = 2 horas",
+    "save": "Salvar Alterações",
+    "create": "Criar Meta",
+    "delete_title": "Excluir Tarefa?",
+    "delete_desc": "Tem certeza que deseja excluir esta tarefa? Seu histórico será preservado, mas não será possível registrar novas sessões.",
+    "cancel": "Cancelar",
+    "delete": "Excluir"
+  }
+  ,
+  "subject_breakdown": {
+    "title": "Distribuição por Matéria",
+    "empty": "Nenhum dado ainda",
+    "rank": "#",
+    "subject": "Matéria",
+    "time": "Tempo",
+    "share": "Participação"
+  }
+}

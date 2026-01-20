@@ -1,0 +1,100 @@
+{
+  "welcome": "Welcome to FocusFlow!",
+  "timer": {
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "active":"Active",
+    "paused": "Paused",
+    "stop":"Stop",
+    "maximize":"Maximize",
+    "total":"Total",
+    "complete": "Completed",
+    "focusing": "Focusing",
+    "elapsed": "Elapsed"
+  },
+  "progress": {
+    "title": "Your Progress",
+    "day": "day"
+  },
+  "loading": {
+    "title": "Loading FocusFlow...",
+    "sync": "Syncing your data from cloud"
+  },
+  "sync": {
+    "saving": "Saving to Firebase...",
+    "saved": "Saved",
+    "error": "Error saving"
+  },
+  "sidebar": {
+    "consistency": "Consistency is key",
+    "dashboard": "Dashboard",
+    "history": "History",
+    "ai_coach": "AI Coach",
+    "manage_tasks": "Manage Tasks",
+    "daily_goal": "Daily Goal Progress"
+  },
+  "dashboard": {
+    "title": "Today's Focus",
+    "subtitle": "Track your 6-hour goal. Stay consistent.",
+    "add_area": "Add New Area",
+    "boost_title": "Need a boost?",
+    "boost_desc": "Get personalized advice on how to optimize your remaining time today.",
+    "talk_ai": "Talk to AI Coach"
+  },
+  "calendar": {
+    "title": "Study History",
+    "date": "Date",
+    "task": "Task",
+    "duration": "Duration",
+    "no_sessions": "No sessions recorded yet.",
+    "streak_title": "Consistency Streak",
+    "day_0": "Sun",
+    "day_1": "Mon",
+    "day_2": "Tue",
+    "day_3": "Wed",
+    "day_4": "Thu",
+    "day_5": "Fri",
+    "day_6": "Sat",
+    "less": "Less",
+    "more": "More"
+  },
+  "assistant": {
+    "title": "AI Study Assistant",
+    "welcome": "Hello! I'm FocusFlow AI. I can analyze your routine, suggest schedule improvements, or give you a motivation boost. How can I help today?",
+    "header": "Study Coach",
+    "powered": "Powered by IA Tecnology",
+    "analyze": "Analyze My Day",
+    "input_placeholder": "Ask for advice..."
+  },
+  "tasks": {
+    "title": "Manage Tasks",
+    "add": "Add Task",
+    "goal": "Goal: {{hours}}h {{minutes}}m",
+    "edit": "Edit Task",
+    "delete": "Delete Task"
+  },
+  "modal": {
+    "edit_goal": "Edit Study Goal",
+    "new_goal": "New Study Goal",
+    "subject": "Subject / Area",
+    "placeholder_subject": "e.g., Data Science",
+    "daily_goal": "Daily Goal (Minutes)",
+    "example_goal": "120 minutes = 2 hours",
+    "save": "Save Changes",
+    "create": "Create Goal",
+    "delete_title": "Delete Task?",
+    "delete_desc": "Are you sure you want to delete this task? Your study history will be preserved, but you won't be able to track new sessions.",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  }
+  ,
+  "subject_breakdown": {
+    "title": "Subject Breakdown",
+    "empty": "No data yet",
+    "rank": "#",
+    "subject": "Subject",
+    "time": "Time",
+    "share": "Share"
+  }
+}

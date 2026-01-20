@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+/* Brand Color Palette */
+:root {
+	--color-top-blue: #5D90C5;
+	--color-teal-light: #89C8C1;
+	--color-teal-dark: #5F9FA6;
+	--color-orange-light: #FA9D4C;
+	--color-orange-dark: #F58C3B;
+}
+
+body {
+	background: linear-gradient(
+		to bottom,
+		var(--color-top-blue) 0%,
+		var(--color-teal-light) 30%,
+		var(--color-teal-dark) 60%,
+		var(--color-orange-light) 85%,
+		var(--color-orange-dark) 100%
+	);
+	min-height: 100vh;
+	margin: 0;
+	font-family: 'Lato', 'Segoe UI', Arial, sans-serif;
+	color: #222;
+}
+
+/* Example: Card/Panel background for contrast */
+.card, .panel, .container {
+	background: rgba(255,255,255,0.95);
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(93,144,197,0.08);
+	padding: 1.5rem;
+	margin: 1rem 0;
+}
+
+/* Buttons */
+button, .btn {
+	background: linear-gradient(90deg, var(--color-top-blue), var(--color-teal-dark));
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 0.75em 1.5em;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+	box-shadow: 0 2px 8px rgba(93,144,197,0.10);
+}
+button:hover, .btn:hover {
+	background: linear-gradient(90deg, var(--color-teal-dark), var(--color-top-blue));
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+	color: var(--color-top-blue);
+	font-weight: 700;
+	margin-top: 0;
+}
+
+/* Links */
+a {
+	color: var(--color-orange-dark);
+	text-decoration: none;
+	transition: color 0.2s;
+}
+a:hover {
+	color: var(--color-orange-light);
+}
+
+/* Utility classes for backgrounds */
+.bg-top-blue { background: var(--color-top-blue) !important; color: #fff !important; }
+.bg-teal-light { background: var(--color-teal-light) !important; }
+.bg-teal-dark { background: var(--color-teal-dark) !important; color: #fff !important; }
+.bg-orange-light { background: var(--color-orange-light) !important; }
+.bg-orange-dark { background: var(--color-orange-dark) !important; color: #fff !important; }
+
+/* Scrollbar styling for professional look */
+::-webkit-scrollbar {
+	width: 10px;
+	background: var(--color-teal-light);
+}
+::-webkit-scrollbar-thumb {
+	background: var(--color-top-blue);
+	border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: var(--color-teal-dark);
+}
